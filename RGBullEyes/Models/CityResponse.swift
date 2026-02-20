@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+struct City: Identifiable, Equatable, Codable {
+    var id: Int
+    var name: String
+    var region: String
+}

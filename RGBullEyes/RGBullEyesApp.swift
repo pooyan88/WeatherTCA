@@ -6,12 +6,15 @@
 //
 
 import SwiftUI
+import ComposableArchitecture
 
 @main
 struct RGBullEyesApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(store: .init(initialState: WeatherReducer.State(), reducer: {
+                WeatherReducer()
+            }))
         }
     }
 }
